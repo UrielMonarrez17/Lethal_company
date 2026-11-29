@@ -136,3 +136,58 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local IDE / Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Local tooling, MCP & AI assistant artifacts
+.mcp/
+.mcp.json
+mcp.json
+mcp_config.json
+.codebase-memory/
+.cbm/
+*codebase-memory*
+*.cbm.db*
+/[Aa]ssets/Plugins/Roslyn/
+/[Aa]ssets/Plugins/Roslyn.meta
+/[Aa]ssets/Plugins.meta
+/[Aa]ssets/Plugins/MCP*
+/[Aa]ssets/Plugins/MCP*.meta
+/[Pp]roject[Ss]ettings/Packages/com.coplaydev.unity-mcp/
+**/MCPForUnity*
+**/UnityMCP*
+
+.gemini/
+.antigravity/
+.claude/
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.codex/
+.aider*
+.ai/
+.agent/
+.agents/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+CURSOR.md
+.github/copilot-instructions.md
+implementation_plan.md
+walkthrough.md
+task.md
+
+# Non-essential local Blender source / backup files
+*.blend1
+*.blend2
+

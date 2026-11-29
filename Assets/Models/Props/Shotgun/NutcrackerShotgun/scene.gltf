@@ -1,0 +1,436 @@
+{
+  "accessors": [
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1120,
+      "max": [
+        0.06610582768917084,
+        0.11163045465946198,
+        0.5199288129806519
+      ],
+      "min": [
+        -0.06255866587162018,
+        -0.20350784063339233,
+        -0.34374386072158813
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 13440,
+      "componentType": 5126,
+      "count": 1120,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -0.9999907612800598,
+        -0.9999985098838806,
+        -0.999505877494812
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1120,
+      "max": [
+        0.99365234375,
+        0.99609375
+      ],
+      "min": [
+        0.00405120849609375,
+        0.00405120849609375
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5125,
+      "count": 2820,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 4,
+      "max": [
+        100.0,
+        0.0,
+        2.6226080080959946e-06,
+        0.0,
+        2.5301881123596104e-06,
+        99.99999237060547,
+        1.0000033378601074,
+        0.0,
+        0.0,
+        1.0000003576278687,
+        99.99998474121094,
+        0.0,
+        3.3057890734718154e-13,
+        0.24435387551784515,
+        1.4816376392445818e-07,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -6.21469595785129e-08,
+        -9.574926451705323e-08,
+        0.0,
+        -9.574882398055706e-08,
+        -1.7583420230948832e-06,
+        -0.9647669196128845,
+        0.0,
+        -6.90051876972575e-07,
+        0.0,
+        1.758347025315743e-06,
+        0.0,
+        -1.249842785690236e-13,
+        -6.013520703618269e-08,
+        0.0,
+        1.0
+      ],
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 1120,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1120,
+      "max": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "VEC4"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "NO DONT EAT ME CASEOH (Ferris wheel) (https://sketchfab.com/NO.DONT.EAT.ME.CASEOH)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/lethal-company-nutcracker-shotgun-98b1081df8ae4fb68e889c49460ed562",
+      "title": "Lethal Company Nutcracker Shotgun"
+    },
+    "generator": "Sketchfab-16.15.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 8960,
+      "byteStride": 8,
+      "name": "shortBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 11280,
+      "byteOffset": 8960,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 8960,
+      "byteOffset": 20240,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 26880,
+      "byteOffset": 29200,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 17920,
+      "byteOffset": 56080,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 256,
+      "byteOffset": 74000,
+      "name": "floatBufferViews"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 74256,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/shotgun_baseColor.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "shotgun",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.7571008093600209
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "lc\\shotgun.dmx_shotgun_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 5,
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 2,
+            "WEIGHTS_0": 6
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "bcd252870c234814b39f674baf728407.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "matrix": [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.629206793918314e-05,
+        -99.99999999999868,
+        0.0,
+        0.0,
+        99.99999999999868,
+        -1.629206793918314e-05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "shotgun_ARM"
+    },
+    {
+      "children": [
+        5,
+        7,
+        6
+      ],
+      "name": "Object_4"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "_rootJoint"
+    },
+    {
+      "matrix": [
+        100.0000000006878,
+        1.9864683628492003e-11,
+        -6.548793923593851e-12,
+        0.0,
+        -6.548793871006415e-12,
+        2.5300977672206552e-06,
+        -99.99999152304505,
+        0.0,
+        -1.9864680773401585e-11,
+        99.99998646209043,
+        2.530097639173545e-06,
+        0.0,
+        -2.4935764142550546e-13,
+        -3.5652053309576104e-07,
+        -9.951596666724072e-07,
+        1.0
+      ],
+      "name": "Object_6"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_7",
+      "skin": 0
+    },
+    {
+      "children": [
+        9
+      ],
+      "name": "Bone_00",
+      "rotation": [
+        0.9911518096923828,
+        1.740533974725622e-07,
+        1.2996968052902957e-06,
+        0.13273322582244873
+      ],
+      "scale": [
+        1.0,
+        0.9999999403953552,
+        0.999996542930603
+      ],
+      "translation": [
+        0.0,
+        0.23574374616146088,
+        -0.0642937570810318
+      ]
+    },
+    {
+      "children": [
+        10
+      ],
+      "name": "Bone.001_01",
+      "rotation": [
+        -2.1045009646059043e-07,
+        0.9911516904830933,
+        0.13273394107818604,
+        1.2507236988312798e-06
+      ],
+      "scale": [
+        1.0,
+        0.9999995231628418,
+        1.0
+      ],
+      "translation": [
+        3.50463812159342e-14,
+        0.24435390532016754,
+        2.015979383429567e-09
+      ]
+    },
+    {
+      "name": "Bone.001_end_02",
+      "rotation": [
+        2.6469779601696886e-23,
+        1.313743708006106e-24,
+        3.308722450212111e-24,
+        1.0
+      ],
+      "translation": [
+        2.4587216693928496e-26,
+        0.019049998372793198,
+        0.0
+      ]
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 4,
+      "joints": [
+        5,
+        8,
+        9,
+        10
+      ],
+      "skeleton": 5
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ]
+}
