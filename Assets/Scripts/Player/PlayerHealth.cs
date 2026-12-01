@@ -26,6 +26,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     private Transform dragAnchor;
     private Vector3 initialSpawnPosition;
     private Quaternion initialSpawnRotation;
+    private Vector3 initialCameraLocalPos;
     private Coroutine respawnCoroutine;
     private float cameraPunchRoll;
 
@@ -39,6 +40,11 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         currentHealth = maxHealth;
         initialSpawnPosition = transform.position;
         initialSpawnRotation = transform.rotation;
+
+        if (playerController.playerCamera != null)
+        {
+            initialCameraLocalPos = playerController.playerCamera.transform.localPosition;
+        }
     }
 
     private void Update()
@@ -164,6 +170,12 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         dragAnchor = null;
         currentHealth = maxHealth;
         cameraPunchRoll = 0f;
+
+        if (playerController.playerCamera != null)
+        {
+            playerController.playerCamera.transform.localPosition = initialCameraLocalPos;
+            playerController.playerCamera.transform.localRotation = Quaternion.identity;
+        }
 
         Vector3 targetPos = spawnPoint != null ? spawnPoint.position : initialSpawnPosition;
         Quaternion targetRot = spawnPoint != null ? spawnPoint.rotation : initialSpawnRotation;
